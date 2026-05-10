@@ -1,0 +1,16 @@
+<h1 class="text-center alert alert-info">Task-3</h1>
+<div class="row" *ngIf="moviesArr.length > 0; else nomovies">
+    <div class="col-md-4 pt-5" *ngFor="let movie of moviesArr">
+        <app-movie-card [movieObj]="movie"></app-movie-card>
+    </div>
+</div>
+
+<ng-template #nomovies>
+    <p class="alert alert-info">
+        No Movies !!!
+    </p>
+</ng-template>
+
+
+
+

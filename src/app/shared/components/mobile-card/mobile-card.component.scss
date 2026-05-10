@@ -1,0 +1,41 @@
+noProAvl {
+    filter: blur(1px)grayscale(1);
+}
+
+.img-container {
+    height: 300px;
+
+    >img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+
+    }
+
+    .noImgText {
+        height: 100%;
+        width: 100%;
+        background-color: #ededed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.noProAvl {
+    filter: blur(1px)grayscale(1);
+   
+}
+
+.isNotAvailable{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
